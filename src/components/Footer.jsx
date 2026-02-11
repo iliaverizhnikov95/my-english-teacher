@@ -20,7 +20,7 @@ function Footer() {
         <a
           className={styles.link}
           target="_blank"
-          href="https://github.com/iliaverizhnikov95"
+          href="https://github.com/iliaverizhnikov95/my-english-teacher"
         >
           🌿 v1.0
         </a>
