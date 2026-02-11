@@ -1,0 +1,15 @@
+.progressWrapper {
+  width: 80rem;
+  height: 1.5rem;
+  background-color: #ddd;
+  border-radius: 5px;
+  overflow: hidden;
+  margin-top: 4rem;
+}
+
+.progressBar {
+  height: 100%;
+  background-color: #4caf50; /* green progress */
+  width: 0%;
+  transition: width 0.4s ease; /* smooth animation */
+}

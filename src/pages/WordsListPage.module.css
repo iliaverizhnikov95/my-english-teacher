@@ -1,0 +1,96 @@
+.mainContainer {
+  display: flex;
+  flex-direction: column;
+  /* width: 40rem; */
+  align-items: center;
+  /* justify-content: center; */
+  min-height: calc(100vh - 5rem);
+
+  background-color: gray;
+  margin: 2.5rem;
+  padding: 2.5rem 5rem;
+  gap: 2rem;
+
+  overflow: visible;
+}
+
+.mainContainer p {
+  font-size: 3rem;
+  font-weight: 500;
+}
+
+.mainContainer > *:first-child {
+  align-self: start;
+}
+
+.containersSection {
+  display: flex;
+  gap: 2rem;
+  margin-top: 10rem;
+}
+
+.listContainer {
+  display: flex;
+  flex-direction: column;
+  width: 60rem;
+  align-items: center;
+
+  background-color: lightblue;
+  border-radius: 7px;
+  padding: 1rem 2rem;
+}
+
+.listContainer p {
+  font-size: 3rem;
+  font-weight: 500;
+}
+
+.wordsList {
+  display: flex;
+  align-items: center;
+  width: 57rem;
+  font-size: 1.8rem;
+
+  background-color: wheat;
+  border-radius: 7px;
+  padding: 1rem 2rem;
+  margin-top: 1rem;
+  /* border-left: 5px solid blue; */
+  cursor: pointer;
+
+  color: inherit;
+  text-decoration: none;
+}
+
+.addBtn {
+  height: 3rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: none;
+  background-color: inherit;
+  color: grey;
+  font-size: 2rem;
+  font-weight: 400;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.addBtn:hover {
+  background-color: orange;
+  color: black;
+}
+
+.firstPart {
+  width: 25rem;
+}
+
+.secondPart {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 28rem;
+}
+
+.unlearned {
+  border-left: 5px solid blue;
+}

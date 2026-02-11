@@ -1,0 +1,40 @@
+{
+  "words": [
+    {
+      "word": "lizard",
+      "translation": "ящерица",
+      "dateOfLearning": "09-02-2026",
+      "lastRepetition": null,
+      "repetitionRating": 0,
+      "difficultFlag": false,
+      "id": "1"
+    },
+    {
+      "word": "home",
+      "translation": "дом",
+      "dateOfLearning": null,
+      "lastRepetition": null,
+      "repetitionRating": 0,
+      "difficultFlag": false,
+      "id": "2"
+    },
+    {
+      "word": "car",
+      "translation": "машина",
+      "dateOfLearning": null,
+      "lastRepetition": null,
+      "repetitionRating": 0,
+      "difficultFlag": true,
+      "id": "3"
+    },
+    {
+      "word": "snake",
+      "translation": "змея",
+      "dateOfLearning": null,
+      "lastRepetition": null,
+      "repetitionRating": 0,
+      "difficultFlag": false,
+      "id": "4"
+    }
+  ]
+}

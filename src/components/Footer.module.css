@@ -1,0 +1,26 @@
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 1.4rem;
+  width: 100%;
+  margin-top: auto;
+}
+
+.link,
+.link:link,
+.link:visited {
+  text-decoration: none;
+  color: var(--main-color);
+}
+
+.link:hover,
+.link:active {
+  text-decoration: underline;
+  color: var(--sub-color);
+}
+
+.footerText {
+  font-size: 1.4rem !important;
+  font-weight: 400 !important;
+}

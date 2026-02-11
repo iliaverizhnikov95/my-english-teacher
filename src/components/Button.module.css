@@ -1,0 +1,34 @@
+.btn {
+  color: inherit;
+  text-transform: uppercase;
+  padding: 0.8rem 1.6rem;
+  font-family: inherit;
+  font-size: 1.5rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  justify-items: center;
+}
+
+.primary {
+  font-weight: 700;
+  background-color: green;
+  color: yellow;
+}
+
+.back {
+  font-weight: 600;
+  background: none;
+  border: 1px solid currentColor;
+}
+
+.positioned {
+  font-weight: 700;
+  position: absolute;
+  z-index: 1000;
+  font-size: 1.4rem;
+  left: 6rem;
+  transform: translateX(1%);
+  background-color: yellow;
+  color: black;
+}

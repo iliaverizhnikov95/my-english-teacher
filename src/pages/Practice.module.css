@@ -1,0 +1,39 @@
+.practice {
+  display: flex;
+  flex-direction: column;
+  margin: 2.5rem;
+  padding: 2.5rem 5rem;
+  background-color: gray;
+  min-height: calc(100vh - 5rem);
+  align-items: center;
+}
+
+.practice h2 {
+  font-size: 4rem;
+  line-height: 1.2;
+  margin-bottom: 3rem;
+}
+
+.practice > *:first-child {
+  align-self: start; 
+}
+
+.row {
+  display: flex;
+  gap: 6rem;
+  position: relative;
+}
+
+/* .mainContainer {
+display: flex;
+  padding-top: 5rem;
+  width: 70rem;
+}
+
+.left {
+
+}
+
+.right {
+  
+} */

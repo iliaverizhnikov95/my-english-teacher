@@ -1,0 +1,24 @@
+.learn {
+  display: flex;
+  flex-direction: column;
+  margin: 2.5rem;
+  padding: 2.5rem 5rem;
+  background-color: gray;
+  min-height: calc(100vh - 5rem);
+  align-items: center;
+  gap: 4rem;
+}
+
+.learn h2 {
+  font-size: 4rem;
+  line-height: 1.2;
+  margin-bottom: 3rem;
+}
+
+.learn > *:first-child {
+  align-self: start; 
+}
+
+.testingList {
+  margin-top: auto;
+}

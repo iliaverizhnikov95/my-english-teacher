@@ -1,0 +1,29 @@
+.item {
+  display: flex;
+  flex-direction: column;
+  margin-top: 10rem;
+
+  gap: 3rem;
+  align-items: center;
+  justify-content: center;
+
+  background-color: white;
+  border-radius: 7px;
+  padding: 1rem 2rem;
+  /* border-left: 5px solid blue;
+  cursor: pointer; */
+
+  /* color: inherit;
+  text-decoration: none; */
+}
+
+.row {
+  display: flex;
+  gap: 2rem;
+  position: relative;
+}
+
+.item p {
+  font-size: 3.5rem;
+  font-weight: 600;
+}
